@@ -1,0 +1,4 @@
+build/
+dist/
+CornerClock.xcodeproj/
+.DS_Store
