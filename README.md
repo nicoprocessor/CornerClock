@@ -38,4 +38,4 @@ The app is ad-hoc signed (`CODE_SIGN_IDENTITY: "-"`) and not notarized. It is in
 
 ## License
 
-Copyright © 2026 nicoprocessor. All rights reserved.
+Public domain, released under the [Unlicense](LICENSE). No conditions, no attribution required.
