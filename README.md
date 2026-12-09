@@ -38,4 +38,4 @@ The app is ad-hoc signed (`CODE_SIGN_IDENTITY: "-"`) and not notarized. It is in
 
 ## License
 
-Public domain, released under the [Unlicense](LICENSE). No conditions, no attribution required.
+Public domain, released under [CC0 1.0 Universal](LICENSE). No conditions, no attribution required.
